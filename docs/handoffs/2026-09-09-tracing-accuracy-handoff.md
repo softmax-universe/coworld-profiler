@@ -77,7 +77,7 @@ Evaluate each for accuracy gained, latency cost, implementation cost, and risk. 
 - Do not change the game or player contract: no new env vars, routes, or artifacts that a game or player must honour.
 - Do not add per-turn instrumentation to the runtime path; per-turn numbers come from the profiler Coworld, not the platform.
 - Do not fork the frozen span vocabulary from spec 0080 (`player.connect`, `player.turn`, `game.step`, `player.turn.duration`, `game.step.duration`); new spans get new names.
-- Do not implement; plan. When the plan is approved, each PR goes through the normal Graphite stack.
+- Stop after delivering the plan. Wait for approval before implementing it. Base independent PRs on `main`. For dependent changes, follow [Softmax’s GitHub stack procedure](https://github.com/softmax-universe/softmax/blob/main/docs/ai/onboarding/services/github-stacks.md) to verify each PR’s ancestry, base, diff and stack membership on GitHub.
 
 ## Where to start reading
 
